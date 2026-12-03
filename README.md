@@ -19,8 +19,10 @@ half_add_sub_tb.v	Stimulus and VCD generation
 
 ### Verilog Program
 ```
+module half_adder ( input wire A, input wire B, output wire Sum, output wire Carry ); assign Sum = A ^ B; // XOR assign Carry = A & B; // AND endmodule module half_subtractor ( input wire A, input wire B, output wire Diff, output wire Borrow ); assign Diff = A ^ B; // XOR assign Borrow = (~A) & B; // A' . B endmodule
 ```
 ### Testbench Program
+<img width="967" height="637" alt="Screenshot 2026-12-03 142143" src="https://github.com/user-attachments/assets/76c19a1d-8dfa-4a6d-93b6-dc0fd402ecaa" />
 
 
 ### Truth Table
@@ -84,7 +86,7 @@ The Half Adder and Half Subtractor were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ### Output
-
+<img width="956" height="512" alt="Screenshot 2026-12-03 144017" src="https://github.com/user-attachments/assets/052ffcce-f320-4c17-b2a5-47f9ba86d64c" />
 
 ### Viva-Voce Questions
 
