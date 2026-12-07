@@ -22,7 +22,8 @@ half_add_sub_tb.v	Stimulus and VCD generation
 module half_adder ( input wire A, input wire B, output wire Sum, output wire Carry ); assign Sum = A ^ B; // XOR assign Carry = A & B; // AND endmodule module half_subtractor ( input wire A, input wire B, output wire Diff, output wire Borrow ); assign Diff = A ^ B; // XOR assign Borrow = (~A) & B; // A' . B endmodule
 ```
 ### Testbench Program
-<img width="967" height="637" alt="Screenshot 2026-12-03 142143" src="https://github.com/user-attachments/assets/76c19a1d-8dfa-4a6d-93b6-dc0fd402ecaa" />
+<img width="958" height="680" alt="Screenshot 2026-12-03 143958" src="https://github.com/user-attachments/assets/538d8ec6-0815-4b72-bfa9-d208d5d0f688" />
+
 
 
 ### Truth Table
